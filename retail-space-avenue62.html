@@ -431,7 +431,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             return encodeURIComponent(item.name) + '=' + encodeURIComponent(item.value);
         }).join('&');
         jQuery.ajax({
-            url: 'https://hooks.zapier.com/hooks/catch/7983829/25syg2b/',
+            // url: 'https://hooks.zapier.com/hooks/catch/7983829/25syg2b/',
             type: 'POST',
             data: dataToSend,
             success: function () {
